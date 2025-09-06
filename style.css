@@ -1,0 +1,39 @@
+body {
+  font-family: Arial;  /* fonte usada no texto */
+  display: flex;       /* ativa o flex box q é um método de organização dos elementos em CSS que facilita muito alinhar coisas na tela */
+  justify-content: center;        /* centraliza na horizontal */
+  align-items: center;            /* centraliza na vertical */
+  margin-top: 10%;         /* margem do topo eu uso com porcentagem por responsividade  mas tem como ser de outras formas px, em, vh ... */
+  background: #f0f0f0;            /* cor de fundo da página */
+}
+
+h1 {
+  color: #333;        /* muda a cor do texto */
+  font-size: 2.5rem;   /* aumenta o tamanho da fonte  pode ser em rem a unidade tbm ex 2.5rem */
+  margin-bottom: 20px; /* espaço abaixo do título , margem de baixo*/
+  border: 2px solid red; /* borda de 2px, linha contínua, cor vermelha, só para mostrar q dá para fazer isso e tem como coloar só no topo border-top e assim vai*/
+}
+
+.container {  /* Tudo se faz dentro de conteiners basicamente*/
+  text-align: center;   /* Aqui é o alinhamento para deixar ele central */
+  max-width: 1200px; /* largura máxima da tela */
+  width: 90%;        /* ocupa 90% da largura da tela, mas nunca ultrapassa 1200px */
+  margin: 0 auto;    /* centraliza horizontalmente */
+  padding: 20px;     /* espaço interno */
+}
+
+button {
+  margin: 10px; /* margem entre um botão e outro*/
+  padding: 15px 25px;  /* espaço interno (altura/largura do botão) */
+  font-size: 16px;   /* tamanho da fonte */
+  border: none;  /* não tem borda, é só apagar essa linha se quiser */
+  border-radius: 8px;   /* deixa as bordas arredondadas */
+  cursor: pointer;  /* muda o mouse para "mãozinha", só coloca se quiser, pq já tem o hoover q qnd passa o mouse ele muda a cor e/ou pula*/
+  background: #0077ff; /* cor de fundo */
+  color: white; /* Ecor da letra */ 
+}
+
+button:hover {
+  background: #005fcc; /* cor que fica passando o mouse em cima*/
+  transform: translateY(-5px);   /* move 5px pra cima (efeito de pulo) */
+}
